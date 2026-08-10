@@ -38,10 +38,10 @@
 
 """
 
-# print("This is karthik. \nHow are you?")
-# print("Hello! \thow you doing?")
-# print("Hello \\Bitch")
-# print('Karthik said : \"Hello man\"')
+print("This is karthik. \nHow are you?")
+print("Hello! \thow you doing?")
+print("Hello \\Bitch")
+print('Karthik said : \"Hello man\"')
 
 
 """
@@ -97,12 +97,77 @@ String Interpolation / f-Strings (Python 3.6+)
 Another new string formatting is string interpolation, f-strings. Strings start with f and we can inject the data in their corresponding positions.
 """
 
-a = 4
-b = 3
-print(f'{a} + {b} = {a +b}')
-print(f'{a} - {b} = {a - b}')
-print(f'{a} * {b} = {a * b}')
-print(f'{a} / {b} = {a / b:.2f}')
-print(f'{a} % {b} = {a % b}')
-print(f'{a} // {b} = {a // b}')
-print(f'{a} ** {b} = {a ** b}')
+# a = 4
+# b = 3
+# print(f'{a} + {b} = {a +b}')
+# print(f'{a} - {b} = {a - b}')
+# print(f'{a} * {b} = {a * b}')
+# print(f'{a} / {b} = {a / b:.2f}')
+# print(f'{a} % {b} = {a % b}')
+# print(f'{a} // {b} = {a // b}')
+# print(f'{a} ** {b} = {a ** b}')
+
+# Python Strings as Sequences of Characters
+
+# Python strings are sequences of characters, and share their basic methods of access with other Python ordered sequences of objects – lists and tuples. The simplest way of extracting single characters from strings (and individual members from any sequence) is to unpack them into corresponding variables.
+
+langauge = 'python'
+# a,b,c,d,e,f = langauge
+# print(a)
+# print(b)
+# print(c)
+# print(d)
+# print(e)
+# print(f)
+
+
+# Accessing Characters in Strings by Index
+
+# In programming counting starts from zero. Therefore the first letter of a string is at zero index and the last letter of a string is the length of a string minus one.
+
+# print(langauge[0]) # p
+# print(langauge[-1]) # n
+
+# Slicing Python Strings
+
+# In python we can slice strings into substrings.
+
+# f3 = langauge[0:3] #pyt
+# l3 = langauge[3:6] #hon
+# print(f3)
+# print(l3)
+
+# another way
+
+# first3 = langauge[:3]
+# last3 = langauge[3:]
+# print(first3) #pyt
+# print(last3) #hon
+
+# l_3 = langauge[-3:] #hon
+# last_3 = langauge[3:] #hon
+# print(l_3)
+# print(last_3)
+
+# Reversing a String
+
+# We can easily reverse strings in python.
+
+grettings = 'Hello'
+reversed_greet = grettings[::-1]
+print(reversed_greet) #olleH
+
+# Skipping Characters While Slicing
+
+# It is possible to skip characters while slicing by passing step argument to slice method.
+
+skip_str = grettings[0:6:2]
+print(skip_str) 
+
+""" 
+Here above the 'Hello' word letters where skipped by : 
+It counts not from zero but 1 for this method. First letter is 'H' then second one is 'e' so skip it and then 'l' is printed bcoz it is not skipped. Then from the letter 'l' we count again and then we skip the second 'l' and then we print 'o'.
+
+"""
+
+
