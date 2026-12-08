@@ -257,7 +257,7 @@ print(evens_and_odd(100))
 # # Call your function factorial, it takes a whole number as a parameter and it return a factorial of the number
 
 def factorial(fact_no):
-   factorial_num = 1
+   factorial_num = 1 # Never keep 0 or negative number because factorial of zero is zero and factorial of negative number is hard to get.
   #  fact_total = 0
    if fact_no > 0:
       for i in range(1,fact_no+1):
