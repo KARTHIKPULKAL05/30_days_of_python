@@ -151,6 +151,7 @@ def greeting_upper_split():
     return 'hello man'
 print(greeting_upper_split())
 
+# Decorator with parameters : 
 
 def decorator_with_parameters(function):
     def wrapper_accepting_parameters(para1, para2, para3):
@@ -191,8 +192,89 @@ def country_name(country):
     return 'The country name is: ' + country
 country_name('india')
 
+# Built-in Higher Order Functions
+
+# Some of the built-in higher order functions that we cover in this part are map(), filter, and reduce. Lambda function can be passed as a parameter and the best use case of lambda functions is in functions like map, filter and reduce.
+
+# Python - Map Function
+
+# The map() function is a built-in function that takes a function and iterable as parameters.
+
+num = [1,2,3,4,5]
+def sq(x):
+    return x ** 2
+
+sq_result = map(sq,num)
+print(list(sq_result))
+
+sq_result = map(lambda x : x ** 2,num)
+print(list(sq_result))
 
 
-        
+def cube(x):
+    return x ** 3
+
+cube_result = map(lambda x : x**3 , num)
+print(list(cube_result))
+
+full_name = ['karthik','pulkal','aiengineer']
+
+def full_name_(x):
+   return x.upper()
+
+result_full_name = map(full_name_,full_name)
+print(list(result_full_name))
+
+
+result_full_name = map(lambda x : x.upper(),full_name)
+print(list(result_full_name))
+
+
+# What actually map does is iterating over a list. For instance, it changes the names to upper case and returns a new list.
+
+# Python - Filter Function
+
+# The filter() function calls the specified function which returns boolean for each item of the specified iterable (list). It filters the items that satisfy the filtering criteria.
+
+numbers = [1,2,3,4,5]
+
+def even_num(num):
+    if num % 2 == 0:
+        return True
+    else:
+        return False
+
+even_result = filter(even_num,numbers)
+print(list(even_result))
+
+def odd_num(x):
+    if x % 2 != 0:
+        return True
+    return False
+
+odd_result = filter(odd_num,numbers)
+print(list(odd_result))
+
+def full_name_filter(name):
+    if len(name) > 7:
+        return True
+    return False
+
+full_name_result = filter(full_name_filter,full_name)
+print(list(full_name_result))
+
+# Python - Reduce Function
+
+# The reduce() function is defined in the functools module and we should import it from this module. Like map and filter it takes two parameters, a function and an iterable. However, it does not return another iterable, instead it returns a single val
+
+from functools import reduce
+str_num = ['1','2','3','4','5']
+def add_num(x,y):
+    return int(x) + int(y)
+
+str_result = reduce(add_num,str_num)
+print(str_result)
+
+
     
     
